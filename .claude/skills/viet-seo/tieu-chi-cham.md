@@ -37,7 +37,7 @@ Chấm phần nội dung bài. Heading, link, ảnh của menu, cột bên, "Tin
 - Băm nhỏ bài thành nhiều mục rời chỉ để chiều AI (quy tắc riêng của bộ công cụ này, không phải chính sách spam của Google).
 - Gán cho sản phẩm tác dụng chữa, phòng hay giảm nguy cơ bệnh (say nắng, sốc nhiệt, đột quỵ, cảm cúm, bệnh hô hấp, viêm, đau nhức), hoặc ghi "lưu thông máu", "tốt cho sức khỏe", kể cả khi chính web đang ghi như vậy. Sản phẩm chỉ nói tác dụng vật lý có nguồn: làm mát, giữ ấm, chống nước, thời gian dùng pin. "Kháng khuẩn" chỉ ghi khi anh gửi kết quả thử nghiệm.
 - Chủ đề sức khỏe, an toàn lao động, tài chính, pháp lý (YMYL) mà không dẫn nguồn chính thức. Cách phòng say nắng, sốc nhiệt chỉ viết theo nguồn y tế chính thức, như lời khuyên chung, không gắn thành công dụng của sản phẩm.
-- Ảnh không thật dùng như ảnh sản phẩm; ảnh hoặc đoạn văn lấy từ web khác. Đoạn văn chép nguyên văn từ web cùng chủ cũng tính lỗi này. Ảnh thật của anh dùng chung giữa các web của anh thì không tính, trừ ảnh có watermark hay logo của thương hiệu khác.
+- Ảnh không thật dùng như ảnh sản phẩm; ảnh hoặc đoạn văn lấy từ web khác. Đoạn văn chép nguyên văn từ web cùng chủ cũng tính lỗi này. Ảnh thật của anh dùng chung giữa các web của anh thì không tính, trừ ảnh có watermark hay logo của web, cửa hàng khác đóng lên ảnh (logo của hãng in trên sản phẩm thì không tính).
 - Link hỏng, link tới trang ẩn, link sang cửa hàng của bên khác. Nêu tên điểm bán ghi trong hồ sơ web, không kèm link, thì không tính.
 - Chê bai đối thủ cụ thể hoặc cả một nhóm hàng của người khác (theo nước sản xuất, theo giá) khi không có nguồn chính thức; ghi "số 1", "tốt nhất", "bán chạy nhất" mà không có số liệu kiểm chứng.
 - Còn sót ghi chú nội bộ, chỗ trống kiểu [cần bổ sung], hoặc lời nói với người duyệt.

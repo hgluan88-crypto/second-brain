@@ -38,7 +38,7 @@ Viết đúng như sau ở phần kết của mọi bài (tên, địa chỉ, đ
 ## 4. Giọng văn
 
 - Xưng hô với người đọc:
-- Người hoặc đơn vị đứng tên tác giả: chỉ ghi tên và vai trò đã công khai trên web (trang hoặc hộp tác giả). Kinh nghiệm, liên hệ riêng và thông tin khác của nhân viên lưu ở Notion, không ghi vào repo khi repo còn để public.
+- Người hoặc đơn vị đứng tên tác giả (anh chọn): đơn vị thì ghi tên đơn vị; anh đứng tên thì ghi "anh Luận"; nhân viên đứng tên thì chỉ ghi vai trò (ví dụ "cửa hàng trưởng"), tên lấy ở Notion hoặc hỏi anh khi viết bài. Không chép tên tài khoản đang hiện dưới bài vào repo. Kinh nghiệm, liên hệ riêng và thông tin khác của nhân viên lưu ở Notion, không ghi vào repo khi repo còn để public.
 - Trang giới thiệu tác giả (đường dẫn, dùng cho `author.url` trong schema):
 - Thuật ngữ, tên sản phẩm viết thế nào:
 
@@ -63,7 +63,7 @@ Viết đúng như sau ở phần kết của mọi bài (tên, địa chỉ, đ
 
 - Ảnh sản phẩm trên web:
 - Thư mục Google Drive (tên thư mục):
-- Ảnh không được dùng (ví dụ ảnh có watermark, logo của thương hiệu khác):
+- Ảnh không được dùng (ví dụ ảnh có watermark, logo của web, cửa hàng khác đóng lên ảnh):
 
 ## 9. Ghi chú kiểm tra web
 

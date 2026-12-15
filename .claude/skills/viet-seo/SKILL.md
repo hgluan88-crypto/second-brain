@@ -12,7 +12,11 @@ Anh gọi bằng `/viet-seo` kèm tên miền và việc cần làm, hoặc nói
 
 Đọc trước: `seo/kien-thuc/tan-lam-seo.md` (SEO và GEO năm 2026; ý ghi "kênh cho rằng" là nhận định của kênh, dùng làm gợi ý, không phải quy tắc), `tieu-chi-cham.md` cùng thư mục (bảng chấm), hồ sơ web `seo/web/<tên-miền>.md`.
 
-**vuabaoho.com**: không lập `seo/web/vuabaoho.com.md`; thông tin web này nằm ở `CLAUDE.md`, `seo/chien-luoc.md`, `seo/chien-luoc-6-thang.md`, `seo/tu-khoa-muc-tieu.md`. Viết bài mới (theo lịch hoặc anh nhờ): skill `dang-bai-seo`. Chấm hoặc sửa bài cũ: chế độ chấm của skill này, chấm theo `seo/tieu-chi-duyet-bai.md` thay cho `tieu-chi-cham.md`; chỉ sửa trên web khi anh bảo. Kế hoạch: gửi anh duyệt rồi mới ghi vào `seo/ke-hoach-noi-dung.md` (lịch 7h50 đọc file này).
+**vuabaoho.com**: không lập `seo/web/vuabaoho.com.md`, bỏ qua Bước 0.
+- Viết bài mới (theo lịch hoặc anh nhờ) và sửa bài do lịch tự động tạo (tag `seo-tu-dong`): skill `dang-bai-seo`.
+- Chấm bài cũ, sửa bài cũ khác: chế độ chấm của skill này. Chấm theo các mục và lỗi nghiêm trọng của `seo/tieu-chi-duyet-bai.md` thay cho `tieu-chi-cham.md`; người chấm vẫn trả JSON theo định dạng cuối `tieu-chi-cham.md`, phần điểm từng mục theo các mục của `seo/tieu-chi-duyet-bai.md`. Chỉ sửa trên web khi anh bảo.
+- Kế hoạch: gửi anh duyệt rồi mới ghi vào `seo/ke-hoach-noi-dung.md` (lịch 7h50 đọc file này).
+- Chỗ nào trong skill nói "hồ sơ web": liên hệ, quan hệ thương hiệu, giao diện xem `CLAUDE.md` (mục "Liên hệ công khai", "Website (Sapo)"); chia vai, việc kỹ thuật xem `seo/chien-luoc.md`, `seo/chien-luoc-6-thang.md`; sổ từ khóa là `seo/tu-khoa-muc-tieu.md`; web cùng chủ là yamako.vn (`seo/web/yamako.vn.md`). Lỗi giao diện và điều mới biết về giao diện chỉ ghi trong báo cáo, đề xuất thêm vào mục 6 "Sửa kỹ thuật" của `seo/chien-luoc-6-thang.md` hoặc mục "Website (Sapo)" của `CLAUDE.md`; anh duyệt mới sửa.
 
 ## Ba việc
 
@@ -28,12 +32,12 @@ Anh gọi bằng `/viet-seo` kèm tên miền và việc cần làm, hoặc nói
 2. **Mỗi ý định tìm kiếm chỉ một trang**, tính cả web cùng chủ (ví dụ yamako.vn và vuabaoho.com). Đã có bài cùng ý định thì sửa bài cũ, không viết bài mới. Không chép bài giữa hai web.
 3. **Viết cho người đọc trước.** Cấu trúc dễ trích dẫn (trả lời thẳng, đoạn ngắn) là để người đọc nhanh; không băm nhỏ, không nhồi từ khóa hay tên thương hiệu để chiều AI. Google không đòi mẹo riêng cho AI; nền vẫn là SEO chuẩn.
 4. **Có điều chỉ web này nói được**: kinh nghiệm thật, ảnh thật, dữ liệu riêng. Không có thì báo anh, không bịa trải nghiệm.
-5. **Ảnh thật.** Không ảnh kho, không ảnh AI giả làm ảnh thật, không ảnh của web khác, không ảnh có watermark hay logo của thương hiệu khác.
+5. **Ảnh thật.** Không ảnh kho, không ảnh AI giả làm ảnh thật, không ảnh của web khác, không ảnh có watermark hay logo của web, cửa hàng khác đóng lên ảnh (logo của hãng in trên sản phẩm thì không tính).
 6. **Thông tin liên hệ và quan hệ thương hiệu đúng hồ sơ web.**
 7. **Không tự đăng, không tự sửa bài đang hiện.** Chỉ tạo bản nháp ẩn khi web có kết nối đăng bài; đăng hay sửa bài trên web khi anh bảo.
 8. **Repo để public**: không ghi mã API, mật khẩu, dữ liệu nội bộ (doanh thu, lương) vào repo, hồ sơ web hay bài viết; không ghi tên, số điện thoại cá nhân hay thông tin khác của nhân viên vào repo.
 
-**Lưu trữ.** Bài viết làm trong thư mục tạm của phiên (scratchpad), không đưa vào repo. Hồ sơ web, sổ từ khóa, kế hoạch nội dung là file trong repo: sửa xong thì báo anh phần thay đổi. Anh đồng ý mới commit, push lên nhánh làm việc và mở yêu cầu gộp (pull request) vào nhánh mặc định của repo (nhánh mà phiên mới tải về), để các phiên sau đọc được. Chưa commit thì ghi rõ trong báo cáo là thay đổi chưa được lưu.
+**Lưu trữ.** Bài viết làm trong thư mục tạm của phiên (scratchpad), không đưa vào repo. Hồ sơ web, sổ từ khóa, kế hoạch nội dung là file trong repo: sửa xong thì báo anh phần thay đổi. Anh đồng ý mới commit, push lên nhánh làm việc và mở yêu cầu gộp (pull request) vào nhánh mặc định của repo (nhánh mà phiên mới tải về), để các phiên sau đọc được. Chưa commit thì ghi rõ trong báo cáo là thay đổi chưa được lưu. Web không phải của anh (khách, đối tác): ghi chú kiểm tra và kế hoạch nội dung lưu ở Notion hoặc thư mục tạm, không đưa vào repo khi repo còn để public.
 
 ## Bước 0. Hồ sơ web
 
@@ -91,9 +95,9 @@ Anh gọi bằng `/viet-seo` kèm tên miền và việc cần làm, hoặc nói
 - Không có thẻ `<h1>` trong nội dung nếu giao diện tự lấy tiêu đề làm H1 (hồ sơ web ghi; chưa rõ thì bỏ H1).
 - Tiêu đề không dùng dấu ngoặc kép ("): nhiều giao diện chèn tiêu đề vào schema mà không thoát ký tự, làm hỏng schema.
 - Dữ liệu có cấu trúc (JSON-LD ở cuối bài), chỉ đánh dấu điều hiện trên trang:
-  - `Article` (headline, author theo hồ sơ web, datePublished, dateModified, publisher), trừ khi giao diện đã tự sinh Article (hồ sơ web mục 3 ghi).
+  - `Article` (headline, image, author có `@type` đúng: Person cho người, Organization cho đơn vị, kèm `url` trang giới thiệu tác giả ở mục 4 hồ sơ web; datePublished, dateModified, publisher), trừ khi giao diện đã tự sinh Article (hồ sơ web mục 3 ghi).
   - `Product` chỉ khi bài nói về một sản phẩm cụ thể (ví dụ bài đánh giá một mẫu).
-  - `FAQPage` cho phần câu hỏi: tùy chọn. Từ 07/05/2026 Google không còn hiện kết quả dạng hỏi đáp, nhưng vẫn đọc để hiểu trang.
+  - `FAQPage` cho phần câu hỏi: tùy chọn. Từ 07/05/2026 Google không còn hiện kết quả dạng hỏi đáp; để lại không có hại nhưng không tạo hiển thị gì trên Google.
   - Không cần `HowTo`: Google bỏ kết quả dạng hướng dẫn từ 9/2023.
   - Ngày theo ISO 8601 (ví dụ 2026-12-15). datePublished, dateModified ghi đúng ngày anh đăng hoặc sửa; giao bài để dán thì nhắc anh sửa ngày khi đăng.
 - HTML sạch: không còn thuộc tính `data-start`, `data-end` (dán từ ChatGPT), style và thẻ thừa (dán từ Word).
@@ -129,8 +133,8 @@ Ngắn, tiếng Việt, xưng "em" gọi "anh": tiêu đề, từ khóa chính, 
    - Dữ liệu có cấu trúc: cả JSON-LD (JSON hợp lệ) và microdata (`itemscope`, `itemprop`). Kiểm tra giá trị: ngày theo ISO 8601 (ví dụ 2025-08-07), URL ảnh mở được, tác giả đúng hồ sơ web. Ghi rõ phần nào do giao diện sinh. Giao diện đã sinh Article thì không đề xuất thêm Article JSON-LD; Article của giao diện sai thì đề xuất sửa trong giao diện (sửa một lần cho mọi bài) và ghi vào mục 9 hồ sơ web.
    - Mở xem từng ảnh, đọc chữ trong ảnh.
    - Tìm mã sót: `data-start`, `data-end`, style dán từ Word, ghi chú nội bộ.
-2. **Từ khóa và bài trùng.** Xác định từ khóa chính của bài theo tiêu đề, đường dẫn, thẻ keywords. Chưa chắc thì chọn theo tiêu đề và ghi vào mục cần anh xác nhận, không dừng chờ. Làm Bước 1 (ý định, câu hỏi nối tiếp) và Bước 2 (bài trùng) cho từ khóa đó, gồm cả web cùng chủ: mở bài cùng đường dẫn ở web kia; thân bài giống nhau thì ghi lỗi nghiêm trọng "trùng nội dung với <web kia>". Thấy bài cùng ý định thì không chuyển sang chấm bài kia: ghi cả nhóm vào lỗi trùng ý định, cách xử lý đề xuất ở bước 5.
-3. **Chấm một lượt** bằng hai agent như bước 6, theo bảng chấm của web (vuabaoho.com: `seo/tieu-chi-duyet-bai.md`; web khác: `tieu-chi-cham.md`). Đưa cho agent: file HTML đã tải, bản trích nội dung, kết quả tra ý định và bài trùng (thay cho file bài và ghi chú nguồn). Chế độ này không có vòng sửa; chỉ khi anh bảo viết lại mới chấm bản viết lại theo bước 6.
+2. **Từ khóa và bài trùng.** Xác định từ khóa chính của bài theo tiêu đề, đường dẫn, thẻ keywords. Chưa chắc thì chọn theo tiêu đề và ghi vào mục cần anh xác nhận, không dừng chờ. Làm Bước 1 (ý định, câu hỏi nối tiếp) và Bước 2 (bài trùng) cho từ khóa đó, gồm cả web cùng chủ: mở bài cùng đường dẫn ở web kia; thân bài giống nhau thì ghi lỗi nghiêm trọng "trùng nội dung với <web kia>". Thấy bài cùng ý định thì không chuyển sang chấm bài kia: ghi cả nhóm vào lỗi trùng ý định, cách xử lý theo mục 5 (Giao) của chế độ này.
+3. **Chấm một lượt** bằng hai agent như Bước 6, theo bảng chấm của web (vuabaoho.com: `seo/tieu-chi-duyet-bai.md`; web khác: `tieu-chi-cham.md`). Đưa cho agent: file HTML đã tải, bản trích nội dung, kết quả tra ý định và bài trùng (thay cho file bài và ghi chú nguồn). Chế độ này không có vòng sửa; chỉ khi anh bảo viết lại mới chấm bản viết lại theo Bước 6.
 4. **Lỗi giao diện.** Lỗi của giao diện hoặc toàn web (dữ liệu có cấu trúc do giao diện sinh, menu, chân trang, tên tác giả mặc định của tài khoản đăng bài): không trừ điểm bài, liệt kê riêng trong báo cáo, đề xuất ghi vào mục 9 hồ sơ web. Điều mới biết về giao diện (có tự sinh H1 không, sinh schema nào) đề xuất ghi vào mục 3. Không ghi tên người hay số điện thoại cá nhân vào hồ sơ.
 5. **Giao** trong thư mục tạm: `cham-bai.md` (điểm từng mục, lỗi nghiêm trọng, 5–10 việc sửa theo thứ tự tác động, cần anh xác nhận, lỗi giao diện) và JSON của người chấm.
    - Bài trùng ý định với bài khác: đề xuất một bài chính cho ý định đó, theo Search Console nếu có và theo chia vai trong hồ sơ web. Trùng trong cùng web: đưa ý hay sang bài chính, ẩn bài còn lại, chuyển hướng 301. Trùng với web cùng chủ: sửa bài cho đúng vai của web (ví dụ trên yamako.vn viết riêng cho áo Yamako); chỉ chuyển hướng sang web kia khi anh quyết. Bài kia ở vuabaoho.com thì đối chiếu `seo/gop-bai-ao-dieu-hoa.md`. Chưa xem Search Console thì chỉ đề xuất, chưa gộp. Anh quyết từng nhóm.
@@ -141,7 +145,7 @@ Ngắn, tiếng Việt, xưng "em" gọi "anh": tiêu đề, từ khóa chính, 
 1. Liệt kê câu hỏi khách hỏi theo hành trình: tìm hiểu, so sánh, chọn, mua, dùng, bảo quản, bảo hành. Nguồn: WebSearch, gợi ý tìm kiếm, câu khách hỏi thật (anh hoặc nhân viên cung cấp).
 2. Gom thành cụm: một trang trụ cột (thường là danh mục hoặc hướng dẫn tổng) và 6–15 bài vệ tinh; mỗi bài một ý định, link về trang trụ cột và link qua lại khi liên quan.
 3. Bảng kế hoạch: tiêu đề dự kiến, từ khóa chính, câu hỏi nối tiếp, dạng nội dung, trang đích để link, dữ liệu riêng cần có, mức ưu tiên (mùa vụ, doanh thu).
-4. Đối chiếu bài đã có trên web và web cùng chủ (như Bước 2) để không trùng. Ghi vào mục "Kế hoạch nội dung" của hồ sơ web (vuabaoho.com: gửi anh duyệt rồi ghi vào `seo/ke-hoach-noi-dung.md`), lưu theo đoạn "Lưu trữ".
+4. Đối chiếu bài đã có trên web và web cùng chủ (như Bước 2) để không trùng. Ghi vào mục "Kế hoạch nội dung" của hồ sơ web (vuabaoho.com: gửi anh duyệt rồi ghi vào `seo/ke-hoach-noi-dung.md`; web không phải của anh: lưu ở Notion hoặc thư mục tạm, không đưa vào repo), lưu theo đoạn "Lưu trữ".
 
 ## Không làm
 
