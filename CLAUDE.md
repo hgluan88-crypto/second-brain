@@ -42,6 +42,10 @@ Claude đọc file này trước khi trả lời bất cứ câu hỏi nào.
 - Bài tự động gắn tag `seo-tu-dong`. Mốc 14 bài đầu để ẩn đã qua.
 - Loạt bài dạng Top, so sánh và phối nội dung: quy tắc trong `seo/chien-luoc.md` (mục "Dạng nội dung và cách phối") và `seo/tieu-chi-duyet-bai.md`.
 
+## Viết SEO cho mọi website
+- Skill `.claude/skills/viet-seo` (gọi `/viet-seo`): viết bài, chấm và sửa bài có sẵn, lập cụm chủ đề cho bất kỳ web nào anh đưa ra. vuabaoho.com: bài mới và việc sửa bài do lịch tự động tạo (tag `seo-tu-dong`) dùng skill `dang-bai-seo`; chấm bài cũ, sửa bài cũ khác dùng chế độ chấm của `viet-seo` với bảng chấm `seo/tieu-chi-duyet-bai.md`.
+- Kiến thức SEO và GEO năm 2026: `seo/kien-thuc/` (tổng hợp kênh TikTok "Tân làm SEO"). Hồ sơ từng web (liên hệ, quan hệ thương hiệu, sổ từ khóa): `seo/web/<tên-miền>.md`; đã có `seo/web/yamako.vn.md`.
+
 ## Chữ viết tắt
 - **CHT = Cửa hàng trưởng** (không phải chỉ huy trưởng)
 - VBH = Vua Bảo Hộ

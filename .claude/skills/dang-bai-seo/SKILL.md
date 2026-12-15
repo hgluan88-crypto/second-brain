@@ -1,6 +1,6 @@
 ---
 name: dang-bai-seo
-description: Viết và đăng một bài blog chuẩn SEO lên vuabaoho.com (Sapo) theo kế hoạch nội dung của Vua Bảo Hộ, có ảnh thật, được duyệt trước khi đăng. Dùng cho lịch đăng bài tự động hằng ngày, hoặc khi anh Luận nhờ viết, đăng hay sửa một bài SEO trên website.
+description: Viết và đăng một bài blog chuẩn SEO lên vuabaoho.com (Sapo) theo kế hoạch nội dung của Vua Bảo Hộ, có ảnh thật, được duyệt trước khi đăng. Dùng cho lịch đăng bài tự động hằng ngày, hoặc khi anh Luận nhờ viết, đăng một bài SEO mới trên vuabaoho.com, hay sửa bài do quy trình này tạo. Chấm, sửa bài cũ khác và mọi việc SEO cho web khác dùng skill viet-seo.
 ---
 
 # Đăng một bài SEO lên vuabaoho.com
