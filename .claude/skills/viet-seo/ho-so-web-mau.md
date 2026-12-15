@@ -1,6 +1,8 @@
 # Hồ sơ web: <tên miền>
 
-Mẫu hồ sơ cho skill `viet-seo`. Chép thành `seo/web/<tên-miền>.md` khi gặp web mới. Chỉ ghi điều đọc được trên web hoặc anh nói; chưa rõ thì ghi "chưa rõ". Repo để public: chỉ ghi thông tin công khai, không ghi mã API, mật khẩu, doanh thu, lương, thông tin nhân viên.
+Mẫu hồ sơ cho skill `viet-seo`. Chép thành `seo/web/<tên-miền>.md` khi gặp web mới. Chỉ ghi điều đọc được trên web hoặc anh nói; chưa rõ thì ghi "chưa rõ". Repo để public: chỉ ghi thông tin công khai, không ghi mã API, mật khẩu, doanh thu, lương, tên hay số điện thoại cá nhân và thông tin khác của nhân viên.
+
+Web không phải của anh (khách, đối tác): hỏi anh trước khi lập hồ sơ trong repo; mục 9 và 10 của web đó lưu ở Notion hoặc thư mục tạm, không đưa vào repo khi repo còn để public.
 
 Lập ngày: … Anh xác nhận ngày: … (chưa xác nhận thì ghi "chưa").
 
@@ -10,28 +12,34 @@ Lập ngày: … Anh xác nhận ngày: … (chưa xác nhận thì ghi "chưa")
 - Ngành, sản phẩm hoặc dịch vụ chính:
 - Khách chính (lẻ, doanh nghiệp, vùng nào):
 - Quan hệ với thương hiệu khác (ví dụ: là hãng, là nhà phân phối, không thuộc chuỗi nào):
+- Câu giới thiệu thương hiệu anh duyệt:
+- Web cùng chủ và cách chia vai (web nào giữ từ khóa nào; tra `seo/tu-khoa-muc-tieu.md` và mục "Định vị" trong `seo/chien-luoc-6-thang.md`):
 
 ## 2. Thông tin liên hệ dùng trong bài
 
-Viết đúng như sau ở mọi bài (tên, địa chỉ, điện thoại giống hệt nhau giúp Google và Google Maps tin tưởng):
+Viết đúng như sau ở phần kết của mọi bài (tên, địa chỉ, điện thoại giống hệt nhau giúp Google và Google Maps tin tưởng):
 
 - Tên:
 - Địa chỉ (ghi cả tên cũ người dùng hay gõ nếu địa danh đã sáp nhập):
 - Điện thoại:
 - Kênh khác (Zalo, TikTok, YouTube, Facebook, Google Business Profile):
+- Số, nút liên hệ trên web mà bài không dùng (ghi lý do; không chép số điện thoại cá nhân):
 
 ## 3. Cách đăng bài
 
 - Nền tảng web (Sapo, WordPress, khác):
 - Có kết nối đăng bài từ môi trường của Claude không (mã API lưu ở Network secrets, không ghi vào đây):
-- Trang blog (đường dẫn), số bài hiện có, ngày kiểm tra:
-- Giao diện có tự lấy tiêu đề làm H1 không:
-- Giao diện có tự sinh schema nào không (Article, BreadcrumbList…):
+- Sitemap (`/sitemap.xml` thường chỉ là danh sách sitemap con): số blog và đường dẫn từng blog, số bài, số sản phẩm, ngày kiểm tra:
+- Giao diện có tự lấy tiêu đề làm H1 không; thân bài nằm trong khối nào:
+- Giao diện tự sinh dữ liệu có cấu trúc nào (JSON-LD hay microdata: Article, BreadcrumbList, Product…) và có lỗi không:
+- Tiêu đề có dấu ngoặc kép có làm hỏng schema không:
+- Tên tác giả hiện ở đâu, lấy từ đâu (ví dụ tên tài khoản đăng bài):
 
 ## 4. Giọng văn
 
 - Xưng hô với người đọc:
-- Người hoặc đơn vị đứng tên tác giả (tên, vai trò, kinh nghiệm; chỉ ghi khi anh đồng ý):
+- Người hoặc đơn vị đứng tên tác giả: chỉ ghi tên và vai trò đã công khai trên web (trang hoặc hộp tác giả). Kinh nghiệm, liên hệ riêng và thông tin khác của nhân viên lưu ở Notion, không ghi vào repo khi repo còn để public.
+- Trang giới thiệu tác giả (đường dẫn, dùng cho `author.url` trong schema):
 - Thuật ngữ, tên sản phẩm viết thế nào:
 
 ## 5. Trang đích theo nhóm
@@ -41,24 +49,25 @@ Viết đúng như sau ở mọi bài (tên, địa chỉ, điện thoại giố
 
 ## 6. Sổ từ khóa (mỗi từ khóa chỉ một trang)
 
-| Từ khóa chính | Trang hoặc bài | Ghi chú |
+| Từ khóa chính | Trang hoặc bài | Ghi chú (bài có giá thì ghi "có giá" để rà lại mỗi tháng) |
 |---|---|---|
 
 ## 7. Điều không được viết
 
-- Mặc định cho mọi web: không bịa giá, khuyến mãi, chính sách, bảo hành, chứng nhận, giải thưởng, số năm kinh nghiệm, số khách hàng, tên khách hàng; không công dụng chữa bệnh.
-- Câu khẳng định trên web cần căn cứ trước khi đưa vào bài:
+- Mặc định cho mọi web: không bịa giá, khuyến mãi, chính sách, bảo hành, chứng nhận, giải thưởng, số năm kinh nghiệm, số khách hàng, tên khách hàng; không gán cho sản phẩm tác dụng chữa, phòng hay giảm nguy cơ bệnh (xem `tieu-chi-cham.md`).
+- Câu khẳng định trên web cần nguồn độc lập hoặc giấy tờ trước khi đưa vào bài:
+- Câu về sức khỏe đang có trên web (không đưa vào bài):
 - Riêng web này:
 
 ## 8. Nguồn ảnh thật
 
 - Ảnh sản phẩm trên web:
 - Thư mục Google Drive (tên thư mục):
-- Ảnh không được dùng:
+- Ảnh không được dùng (ví dụ ảnh có watermark, logo của thương hiệu khác):
 
 ## 9. Ghi chú kiểm tra web
 
-Những điều thấy khi đọc web (lỗi, rủi ro SEO, việc cần người làm), kèm ngày kiểm tra.
+Những điều thấy khi đọc web (lỗi, rủi ro SEO, việc cần người làm), kèm ngày kiểm tra. Không ghi tên người hay số điện thoại cá nhân.
 
 ## 10. Kế hoạch nội dung
 
